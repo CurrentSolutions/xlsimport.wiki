@@ -1,0 +1,5 @@
+Welcome to the xlsimport wiki!
+
+xlsimport is plugin for the open source digital asset management software ["ResourceSpace"](http://www.resourcespace.com/). It provides an easy to use bulk import and update feature wich can handle Excel files directly. With an easy to use user interface even a technically non experienced end user should be able to upload and update large quantities of resources easily.
+
+Xlsimport uses the [PHPExcel project](https://github.com/PHPOffice/PHPExcel) to read spreadsheet files. In such a spreadsheet file users may organize the meta data of their digital assets and also provide a filename for each asset. To be able to use xlsimport you will also have to provide an upload area in your filesystem where can copy the actual asset files to for uploading (ie. a samba share or a place accessible via webdav).
